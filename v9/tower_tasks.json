@@ -1,0 +1,71 @@
+
+{
+    "version": 1,
+    "name": "tower-training",
+    "tasks": [
+        {
+            "id": "tower_7_finish",
+            "skill": "straight_jump",
+            "difficulty": 1,
+            "start": {
+                "x": -3.5,
+                "y": -47,
+                "z": 72.5,
+                "yaw": 0,
+                "pitch": 0
+            },
+            "targets": [[-4, -48, 74]],
+            "max_ticks": 60,
+            "yaw_jitter": 5,
+            "pitch_jitter": 0
+        },
+        {
+            "id": "tower_5_6",
+            "skill": "straight_jump",
+            "difficulty": 2,
+            "start": {
+                "x": -6.5,
+                "y": -47,
+                "z": 66.5,
+                "yaw": 0,
+                "pitch": 0
+            },
+            "targets": [[-7, -48, 69]],
+            "max_ticks": 60,
+            "yaw_jitter": 5,
+            "pitch_jitter": 0
+        },
+        {
+            "id": "tower_6_7",
+            "skill": "diagonal_jump",
+            "difficulty": 1,
+            "start": {
+                "x": -6.5,
+                "y": -47,
+                "z": 69.5,
+                "yaw": -45,
+                "pitch": 0
+            },
+            "targets": [[-4, -48, 72]],
+            "max_ticks": 80,
+            "yaw_jitter": 5,
+            "pitch_jitter": 0
+        },
+        {
+            "id": "tower_4_5",
+            "skill": "jump_up",
+            "difficulty": 1,
+            "start": {
+                "x": -9.5,
+                "y": -48,
+                "z": 67.5,
+                "yaw": -108,
+                "pitch": 0
+            },
+            "targets": [[-7, -48, 66]],
+            "max_ticks": 80,
+            "yaw_jitter": 5,
+            "pitch_jitter": 0
+        }
+    ]
+}

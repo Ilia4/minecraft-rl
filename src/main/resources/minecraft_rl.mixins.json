@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "local.minecraftrl.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["MinecraftMixin", "LocalPlayerMixin", "KeyMappingMixin", "ClientPacketListenerMixin",
+             "MouseHandlerMixin", "LivingEntityAccessor", "PlayerAccessor", "PlayerTouchMixin", "CommandsMixin",
+             "IntegratedServerMixin", "LevelExtractorMixin", "ReplayBlockMixin", "WalkAnimationAccessor"],
+  "injectors": {"defaultRequire": 1}
+}
